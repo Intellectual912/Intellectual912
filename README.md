@@ -1,6 +1,6 @@
-![Hassan Siddibapa — applied machine learning and software engineering; B.E. CSE (AI & ML), AITM / VTU](assets/banner.svg)
+![Hassan Siddibapa — applied machine learning and software engineering; B.E. CSE (AI & ML), AITM](assets/banner.svg)
 
-I'm a B.E. Computer Science and Engineering (AI & ML) undergraduate at **Anjuman Institute of Technology and Management (VTU)**. I work on applied machine learning, data-driven systems and full-stack software, with a particular interest in learning analytics and reliable AI applications.
+I'm a B.E. Computer Science and Engineering (AI & ML) undergraduate at **Anjuman Institute of Technology and Management**. I work on applied machine learning, data-driven systems and full-stack software, with a particular interest in learning analytics and reliable AI applications.
 
 ## Featured work
 
